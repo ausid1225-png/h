@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لانشر OS 18</string>
+    <string name="notification_service_label">لوحة إشعارات OS 18</string>
+
+    <!-- Core navigation & overlays -->
+    <string name="search_placeholder">ابحث عن التطبيقات والإجراءات…</string>
+    <string name="app_library_title">مكتبة التطبيقات</string>
+    <string name="app_library_empty">لا توجد تطبيقات مطابقة</string>
+    <string name="all_apps_az">جميع التطبيقات</string>
+    <string name="control_center">مركز التحكم</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="lock_screen_companion">مرافق شاشة القفل</string>
+    <string name="app_switcher">مبدّل التطبيقات</string>
+    <string name="settings_title">إعدادات OS 18</string>
+    <string name="done">تم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="confirm">تأكيد</string>
+    <string name="open">فتح</string>
+    <string name="enable">تفعيل</string>
+    <string name="granted">مفعّل</string>
+    <string name="not_granted">يحتاج إعداد</string>
+
+    <!-- Launcher Actions -->
+    <string name="action_edit_home">تعديل الشاشة الرئيسية</string>
+    <string name="action_add_widget">إضافة ويدجت</string>
+    <string name="action_app_info">معلومات التطبيق</string>
+    <string name="action_remove_home">إزالة من الرئيسية</string>
+    <string name="action_uninstall">إلغاء التثبيت</string>
+    <string name="action_add_dock">إضافة إلى Dock</string>
+    <string name="action_remove_dock">إزالة من Dock</string>
+    <string name="action_rename_icon">تخصيص الأيقونة</string>
+    <string name="action_create_folder">نقل إلى مجلد</string>
+    <string name="action_new_folder">مجلد جديد</string>
+    <string name="action_delete_folder">تفكيك المجلد</string>
+    <string name="action_set_default_home">تعيين كرئيسية افتراضية</string>
+    <string name="default_home_banner">اضغط لتعيين لانشر OS 18 كشاشة رئيسية افتراضية</string>
+    <string name="folder_default_name">مجلد</string>
+    <string name="rename_folder_hint">اسم المجلد</string>
+    <string name="custom_label_hint">الاسم المعروض</string>
+    <string name="icon_pack_override">نمط الأيقونة المخصص</string>
+    <string name="icon_override_auto">تلقائي / الأصلي</string>
+    <string name="edit_mode_hint">اسحب الأيقونات لإعادة الترتيب • أسقط فوق أيقونة أخرى لإنشاء مجلد</string>
+    <string name="move_left">تحريك لليسار</string>
+    <string name="move_right">تحريك لليمين</string>
+    <string name="move_page_next">الصفحة التالية</string>
+    <string name="move_page_prev">الصفحة السابقة</string>
+
+    <!-- Control Center -->
+    <string name="cc_wifi">واي فاي</string>
+    <string name="cc_bluetooth">بلوتوث</string>
+    <string name="cc_airplane">وضع الطيران</string>
+    <string name="cc_cellular">بيانات الجوال</string>
+    <string name="cc_flashlight">الفلاش</string>
+    <string name="cc_rotation_lock">قفل الدوران</string>
+    <string name="cc_brightness">السطوع</string>
+    <string name="cc_volume">الصوت</string>
+    <string name="cc_battery">البطارية</string>
+    <string name="cc_charging">جارٍ الشحن</string>
+    <string name="cc_discharging">على البطارية</string>
+    <string name="cc_media_idle">لا توجد وسائط قيد التشغيل</string>
+    <string name="cc_media_prev">المقطع السابق</string>
+    <string name="cc_media_play">تشغيل أو إيقاف مؤقت</string>
+    <string name="cc_media_next">المقطع التالي</string>
+    <string name="cc_system_settings">إعدادات النظام</string>
+    <string name="cc_launcher_settings">إعدادات OS 18</string>
+    <string name="cc_camera">الكاميرا</string>
+    <string name="cc_calculator">الحاسبة</string>
+    <string name="cc_dnd">التركيز / عدم الإزعاج</string>
+    <string name="cc_on">مفعّل</string>
+    <string name="cc_off">متوقف</string>
+    <string name="cc_panel_hint">يتطلب Android 10+/EMUI فتح لوحة النظام لتغيير حالة الشبكات اللاسلكية.</string>
+    <string name="cc_write_settings_hint">امنح صلاحية تعديل إعدادات النظام للتحكم المباشر بالسطوع وقفل الدوران.</string>
+    <string name="cc_torch_unavailable">لم يتم العثور على فلاش خلفي في هذا الجهاز.</string>
+
+    <!-- Notifications -->
+    <string name="notif_permission_title">صلاحية الإشعارات مطلوبة</string>
+    <string name="notif_permission_body">امنح صلاحية الوصول للإشعارات لعرض إشعاراتك وتجميعها محلياً على جهازك. لا يتم إرسال أي بيانات لخوادم خارجية.</string>
+    <string name="notif_grant_btn">فتح صلاحية الإشعارات</string>
+    <string name="notif_empty_title">لا توجد إشعارات جديدة</string>
+    <string name="notif_empty_body">كل شيء منظم حالياً.</string>
+    <string name="notif_clear_all">مسح الكل</string>
+    <string name="notif_hidden_content">تم إخفاء محتوى الإشعار لحماية الخصوصية</string>
+    <string name="notif_hide_sensitive">إخفاء المحتوى الحساس</string>
+    <string name="notif_local_badge">معالجة محلية 100% • دون خوادم</string>
+
+    <!-- Lock Screen Companion -->
+    <string name="lock_disclosure_title">تنبيه تجربة المعاينة المرافقة</string>
+    <string name="lock_disclosure_body">تقدّم هذه الشاشة تجربة مرافقة مستوحاة من شاشات القفل الرائدة. لا تتجاوز أو تستبدل شاشة القفل الآمنة في EMUI 16 أو كلمة المرور أو البصمة.</string>
+    <string name="lock_swipe_unlock">اسحب للأعلى أو اضغط للعودة</string>
+    <string name="lock_weather_unavailable">دون اتصال • الطقس المباشر يتطلب خدمة وموقع</string>
+    <string name="lock_next_alarm">المنبّه التالي</string>
+    <string name="lock_no_alarm">لا يوجد منبّه</string>
+    <string name="lock_clock_style">لون الساعة</string>
+
+    <!-- App Switcher -->
+    <string name="switcher_empty_title">لا توجد تطبيقات حديثة</string>
+    <string name="switcher_empty_body">افتح تطبيقات من الشاشة الرئيسية أو فعّل صلاحية الاستخدام لعرض سجل النظام.</string>
+    <string name="switcher_emui_note">السحب للأعلى يزيل البطاقة من هذه القائمة فقط. مدير مهام EMUI الأصلي هو المسؤول عن إيقاف العمليات في الخلفية.</string>
+    <string name="switcher_usage_btn">تفعيل صلاحية الاستخدام</string>
+
+    <!-- Widgets -->
+    <string name="widgets_title">الويدجت</string>
+    <string name="widgets_builtin">ويدجت مباشرة مدمجة</string>
+    <string name="widgets_system">ويدجت Android المثبتة</string>
+    <string name="widget_clock_title">الساعة والتاريخ</string>
+    <string name="widget_battery_title">حلقات البطارية</string>
+    <string name="widget_device_title">حالة الجهاز</string>
+    <string name="widget_calendar_title">شريط التقويم</string>
+    <string name="widget_no_system">لا توجد ويدجت خارجية متاحة أو تم إلغاء الإذن.</string>
+    <string name="widget_remove">إزالة الويدجت</string>
+    <string name="widget_storage">التخزين</string>
+    <string name="widget_memory">الذاكرة</string>
+
+    <!-- Categories -->
+    <string name="cat_communication">التواصل والمكالمات</string>
+    <string name="cat_media">الصور والوسائط</string>
+    <string name="cat_productivity">الإنتاجية</string>
+    <string name="cat_games">الألعاب</string>
+    <string name="cat_utilities">الأدوات والمرافق</string>
+    <string name="cat_system">النظام وأخرى</string>
+
+    <!-- Settings -->
+    <string name="sec_appearance">المظهر والخلفيات</string>
+    <string name="sec_icons">نظام الأيقونات</string>
+    <string name="sec_layout">الشاشة الرئيسية و Dock</string>
+    <string name="sec_motion">الوضع والحركات</string>
+    <string name="sec_privacy">الإشعارات والخصوصية</string>
+    <string name="sec_permissions">إدارة الصلاحيات</string>
+    <string name="sec_huawei">دليل توافق Huawei EMUI 16</string>
+    <string name="sec_about">الجهاز والتشخيص</string>
+
+    <string name="set_wallpaper">معرض الخلفيات</string>
+    <string name="set_custom_photo">اختيار صورة</string>
+    <string name="set_icon_style">نمط الأيقونات</string>
+    <string name="style_standard">قياسي</string>
+    <string name="style_dark">داكن</string>
+    <string name="style_tinted">ملوّن</string>
+    <string name="set_icon_size">حجم الأيقونات</string>
+    <string name="set_corner_radius">استدارة الحواف</string>
+    <string name="set_show_labels">إظهار أسماء التطبيقات</string>
+    <string name="set_grid_cols">أعمدة الشبكة</string>
+    <string name="set_dock_style">شكل Dock</string>
+    <string name="dock_glass">زجاج عائم</string>
+    <string name="dock_capsule">كبسولة</string>
+    <string name="dock_minimal">بسيط</string>
+    <string name="set_theme_mode">وضع المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="set_motion_mode">سرعة الحركات</string>
+    <string name="motion_fluid">سلس 120Hz</string>
+    <string name="motion_snappy">سريع</string>
+    <string name="motion_reduced">تقليل الحركة</string>
+    <string name="set_tint_color">لون تظليل الأيقونات</string>
+
+    <string name="perm_default_home">الشاشة الرئيسية الافتراضية</string>
+    <string name="perm_default_home_desc">ضرورية للعمل كلانشر أساسي وعرض اختصارات التطبيقات.</string>
+    <string name="perm_notification">الوصول للإشعارات</string>
+    <string name="perm_notification_desc">اختياري. يعرض ويجمع إشعاراتك محلياً دون أي رفع سحابي.</string>
+    <string name="perm_write_settings">تعديل إعدادات النظام</string>
+    <string name="perm_write_settings_desc">اختياري. يمكّن مركز التحكم من تغيير السطوع وقفل الدوران.</string>
+    <string name="perm_usage_stats">إحصاءات الاستخدام</string>
+    <string name="perm_usage_stats_desc">اختياري. يعرض التطبيقات المستخدمة حديثاً داخل مبدّل التطبيقات.</string>
+
+    <string name="huawei_intro">إرشادات مخصصة لهاتف Huawei Pura 90s Pro Max بنظام EMUI 16 (دون الاعتماد على خدمات Google).</string>
+    <string name="huawei_step_home">1. التثبيت كرئيسية افتراضية: الإعدادات ← التطبيقات ← التطبيقات الافتراضية ← الشاشة الرئيسية ← لانشر OS 18.</string>
+    <string name="huawei_step_battery">2. منع الإغلاق التلقائي: الإعدادات ← البطارية ← تشغيل التطبيقات ← لانشر OS 18 ← إدارة يدوياً (فعّل التشغيل التلقائي والعمل في الخلفية).</string>
+    <string name="huawei_step_notif">3. صلاحية الإشعارات: الإعدادات ← الأمان والخصوصية ← وصول خاص ← الوصول إلى الإشعارات.</string>
+    <string name="huawei_step_limits">4. القيود الفعلية للنظام: يمنع EMUI 16 التطبيقات الخارجية من استبدال شاشة القفل الآمنة أو إيقاف الشبكات مباشرة أو إغلاق التطبيقات قسراً دون لوحات النظام.</string>
+    <string name="huawei_open_app_settings">فتح إعدادات التطبيق</string>
+    <string name="huawei_open_battery">فتح إعدادات البطارية</string>
+
+    <string name="privacy_statement">يتم حفظ جميع الترتيبات والمجلدات وDock والتفضيلات محلياً عبر Room وDataStore. لا توجد إعلانات أو تتبع أو خدمات Google إلزامية.</string>
+    <string name="reset_defaults">استعادة الترتيب والإعدادات الافتراضية</string>
+    <string name="reset_dialog_title">استعادة الافتراضيات؟</string>
+    <string name="reset_dialog_body">سيُعاد تعيين ترتيب الأيقونات والمجلدات وDock والمظهر إلى الوضع الافتراضي. لن يُحذف أي تطبيق من هاتفك.</string>
+    <string name="diag_device">الجهاز</string>
+    <string name="diag_android">واجهة Android</string>
+    <string name="diag_gms">خدمات Google</string>
+    <string name="diag_gms_none">غير مطلوبة (0% GMS)</string>
+    <string name="diag_refresh">معدل تحديث الشاشة</string>
+    <string name="diag_installed_apps">التطبيقات المثبتة</string>
+    <string name="app_version_label">الإصدار 1.0 • بناء 1</string>
+</resources>

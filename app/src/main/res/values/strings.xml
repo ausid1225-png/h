@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OS 18 Launcher</string>
+    <string name="notification_service_label">OS 18 Notification Panel</string>
+
+    <!-- Core navigation & overlays -->
+    <string name="search_placeholder">Search apps, actions…</string>
+    <string name="app_library_title">App Library</string>
+    <string name="app_library_empty">No matching apps found</string>
+    <string name="all_apps_az">All Apps A–Z</string>
+    <string name="control_center">Control Center</string>
+    <string name="notifications">Notifications</string>
+    <string name="lock_screen_companion">Lock Companion</string>
+    <string name="app_switcher">App Switcher</string>
+    <string name="settings_title">OS 18 Settings</string>
+    <string name="done">Done</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="confirm">Confirm</string>
+    <string name="open">Open</string>
+    <string name="enable">Enable</string>
+    <string name="granted">Active</string>
+    <string name="not_granted">Needs Setup</string>
+
+    <!-- Launcher Actions -->
+    <string name="action_edit_home">Edit Home Screen</string>
+    <string name="action_add_widget">Add Widget</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_remove_home">Remove from Home</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_add_dock">Add to Dock</string>
+    <string name="action_remove_dock">Remove from Dock</string>
+    <string name="action_rename_icon">Customize Icon</string>
+    <string name="action_create_folder">Move to Folder</string>
+    <string name="action_new_folder">New Folder</string>
+    <string name="action_delete_folder">Dissolve Folder</string>
+    <string name="action_set_default_home">Set Default Home</string>
+    <string name="default_home_banner">Tap to set OS 18 Launcher as your default Home Screen</string>
+    <string name="folder_default_name">Folder</string>
+    <string name="rename_folder_hint">Folder name</string>
+    <string name="custom_label_hint">Custom display label</string>
+    <string name="icon_pack_override">Curated Icon Style</string>
+    <string name="icon_override_auto">Auto / Original</string>
+    <string name="edit_mode_hint">Drag icons to reorder • Drop onto another icon to create a folder</string>
+    <string name="move_left">Move Left</string>
+    <string name="move_right">Move Right</string>
+    <string name="move_page_next">Next Page</string>
+    <string name="move_page_prev">Previous Page</string>
+
+    <!-- Control Center -->
+    <string name="cc_wifi">Wi-Fi</string>
+    <string name="cc_bluetooth">Bluetooth</string>
+    <string name="cc_airplane">Airplane</string>
+    <string name="cc_cellular">Mobile Data</string>
+    <string name="cc_flashlight">Torch</string>
+    <string name="cc_rotation_lock">Rotation Lock</string>
+    <string name="cc_brightness">Display</string>
+    <string name="cc_volume">Sound</string>
+    <string name="cc_battery">Battery</string>
+    <string name="cc_charging">Charging</string>
+    <string name="cc_discharging">On Battery</string>
+    <string name="cc_media_idle">No active media session</string>
+    <string name="cc_media_prev">Previous track</string>
+    <string name="cc_media_play">Play or pause</string>
+    <string name="cc_media_next">Next track</string>
+    <string name="cc_system_settings">System Settings</string>
+    <string name="cc_launcher_settings">OS 18 Settings</string>
+    <string name="cc_camera">Camera</string>
+    <string name="cc_calculator">Calculator</string>
+    <string name="cc_dnd">Focus / DND</string>
+    <string name="cc_on">On</string>
+    <string name="cc_off">Off</string>
+    <string name="cc_panel_hint">Android 10+/EMUI requires opening the system panel to toggle radios.</string>
+    <string name="cc_write_settings_hint">Grant Modify System Settings to control global brightness and rotation lock.</string>
+    <string name="cc_torch_unavailable">No rear camera flash detected on this device.</string>
+
+    <!-- Notifications -->
+    <string name="notif_permission_title">Notification Access Needed</string>
+    <string name="notif_permission_body">Grant Notification Access so OS 18 Launcher can display and group your live notifications locally on-device. Zero data ever leaves your phone.</string>
+    <string name="notif_grant_btn">Open Notification Access</string>
+    <string name="notif_empty_title">All Caught Up</string>
+    <string name="notif_empty_body">No active notifications right now.</string>
+    <string name="notif_clear_all">Clear All</string>
+    <string name="notif_hidden_content">Notification content hidden for privacy</string>
+    <string name="notif_hide_sensitive">Hide Sensitive Preview</string>
+    <string name="notif_local_badge">100% On-Device • Zero Cloud Sync</string>
+
+    <!-- Lock Screen Companion -->
+    <string name="lock_disclosure_title">Companion Preview Notice</string>
+    <string name="lock_disclosure_body">This companion screen previews a flagship lock screen experience. It never bypasses or replaces EMUI 16\'s secure PIN, password, or biometric lock.</string>
+    <string name="lock_swipe_unlock">Swipe up or tap to return home</string>
+    <string name="lock_weather_unavailable">Offline • Live weather requires location permission &amp; service</string>
+    <string name="lock_next_alarm">Next Alarm</string>
+    <string name="lock_no_alarm">No alarm set</string>
+    <string name="lock_clock_style">Clock Color</string>
+
+    <!-- App Switcher -->
+    <string name="switcher_empty_title">No Recent Apps</string>
+    <string name="switcher_empty_body">Launch apps from the Home Screen or grant Usage Access to view recent system activity.</string>
+    <string name="switcher_emui_note">Swipe up removes a card from this deck. EMUI\'s native task manager controls force-stopping background processes.</string>
+    <string name="switcher_usage_btn">Enable Usage Access</string>
+
+    <!-- Widgets -->
+    <string name="widgets_title">Widgets</string>
+    <string name="widgets_builtin">Built-In Live Widgets</string>
+    <string name="widgets_system">Installed Android Widgets</string>
+    <string name="widget_clock_title">Clock &amp; Date</string>
+    <string name="widget_battery_title">Battery Rings</string>
+    <string name="widget_device_title">Device Status</string>
+    <string name="widget_calendar_title">Calendar Strip</string>
+    <string name="widget_no_system">No external widgets reported or bind permission was cancelled.</string>
+    <string name="widget_remove">Remove Widget</string>
+    <string name="widget_storage">Storage</string>
+    <string name="widget_memory">Memory</string>
+
+    <!-- Categories -->
+    <string name="cat_communication">Social &amp; Calls</string>
+    <string name="cat_media">Photos &amp; Media</string>
+    <string name="cat_productivity">Productivity</string>
+    <string name="cat_games">Games</string>
+    <string name="cat_utilities">Utilities &amp; Tools</string>
+    <string name="cat_system">System &amp; Other</string>
+
+    <!-- Settings -->
+    <string name="sec_appearance">Appearance &amp; Wallpaper</string>
+    <string name="sec_icons">Icon System</string>
+    <string name="sec_layout">Home Screen &amp; Dock</string>
+    <string name="sec_motion">Theme &amp; Motion</string>
+    <string name="sec_privacy">Notifications &amp; Privacy</string>
+    <string name="sec_permissions">Permissions Manager</string>
+    <string name="sec_huawei">Huawei EMUI 16 Guide</string>
+    <string name="sec_about">Device &amp; Diagnostics</string>
+
+    <string name="set_wallpaper">Wallpaper Gallery</string>
+    <string name="set_custom_photo">Choose Photo</string>
+    <string name="set_icon_style">Icon Mode</string>
+    <string name="style_standard">Standard</string>
+    <string name="style_dark">Dark</string>
+    <string name="style_tinted">Tinted</string>
+    <string name="set_icon_size">Icon Size</string>
+    <string name="set_corner_radius">Squircle Softness</string>
+    <string name="set_show_labels">Show App Labels</string>
+    <string name="set_grid_cols">Grid Columns</string>
+    <string name="set_dock_style">Dock Style</string>
+    <string name="dock_glass">Floating Glass</string>
+    <string name="dock_capsule">Pill Capsule</string>
+    <string name="dock_minimal">Minimal</string>
+    <string name="set_theme_mode">Appearance Mode</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="set_motion_mode">Animation Feel</string>
+    <string name="motion_fluid">Fluid 120Hz</string>
+    <string name="motion_snappy">Snappy</string>
+    <string name="motion_reduced">Reduced Motion</string>
+    <string name="set_tint_color">Icon Tint Accent</string>
+
+    <string name="perm_default_home">Default Home Launcher</string>
+    <string name="perm_default_home_desc">Required to stay as your primary Home screen and load app shortcuts.</string>
+    <string name="perm_notification">Notification Access</string>
+    <string name="perm_notification_desc">Optional. Displays and groups live notifications locally with zero cloud upload.</string>
+    <string name="perm_write_settings">Modify System Settings</string>
+    <string name="perm_write_settings_desc">Optional. Lets Control Center change system brightness and rotation lock directly.</string>
+    <string name="perm_usage_stats">Usage Access</string>
+    <string name="perm_usage_stats_desc">Optional. Populates recent apps inside the App Switcher card deck.</string>
+
+    <string name="huawei_intro">Tailored guidance for Huawei Pura 90s Pro Max running EMUI 16 (no Google Mobile Services required).</string>
+    <string name="huawei_step_home">1. Keep as Default Home: Settings → Apps → Default apps → Home screen → OS 18 Launcher.</string>
+    <string name="huawei_step_battery">2. Prevent Background Closing: Settings → Battery → App launch → OS 18 Launcher → Manage manually (enable Auto-launch &amp; Run in background).</string>
+    <string name="huawei_step_notif">3. Notification Access: Settings → Security / Privacy → Special access → Notification access.</string>
+    <string name="huawei_step_limits">4. Honest System Limits: EMUI 16 prevents third-party apps from replacing the secure lock screen, directly toggling Wi-Fi/Airplane radios, or force-killing other apps without system panels.</string>
+    <string name="huawei_open_app_settings">Open App Settings</string>
+    <string name="huawei_open_battery">Open Battery Settings</string>
+
+    <string name="privacy_statement">All app layouts, folders, dock items, and customization settings are stored locally via Room and DataStore. No analytics, ads, cloud tracking, or GMS dependencies exist.</string>
+    <string name="reset_defaults">Restore Default Layout &amp; Settings</string>
+    <string name="reset_dialog_title">Restore Defaults?</string>
+    <string name="reset_dialog_body">This resets your icon positions, folders, dock, and visual preferences back to the initial flagship arrangement. No installed apps will be uninstalled.</string>
+    <string name="diag_device">Device</string>
+    <string name="diag_android">Android API</string>
+    <string name="diag_gms">Google Services</string>
+    <string name="diag_gms_none">Not Required (0% GMS)</string>
+    <string name="diag_refresh">Display Refresh Rate</string>
+    <string name="diag_installed_apps">Installed Apps Found</string>
+    <string name="app_version_label">Version 1.0 • Build 1</string>
+</resources>

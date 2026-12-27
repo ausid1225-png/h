@@ -1,0 +1,6 @@
+{
+  "name": "OS 18 Launcher",
+  "description": "A fluid, customizable native Android home launcher experience inspired by modern flagship mobile design, built for Huawei Pura 90s Pro Max and EMUI 16 with local-only privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
